@@ -1,0 +1,12 @@
+# operation 1 (NFR-06),verify_hop() on the Nth transfer alone
+# operation 2 (NFR-12),verify_record() whole chain - integrity AND per-event attribution
+# supersedes,custody-sim-measurements-2026-11-17.csv (integrity only)
+# environment,python=3.13.7; cryptography=50.0.2; implementation=CPython; machine=AMD64; system=Windows; surface=local; seed=20261117; rounds=5; repeats_hop=500; repeats_record=50
+# NOT deployment latency or throughput,NFR-13
+n_hops,nfr06_hop_median_ns,nfr06_hop_min_ns,nfr06_hop_max_ns,nfr12_record_median_ns,nfr12_record_min_ns,nfr12_record_max_ns,nfr12_amortised_per_hop_ns,rounds
+1,422550.0,414000.0,447600.0,430850.0,399900.0,501200.0,430850.0,5
+2,415350.0,402200.0,422300.0,898850.0,815400.0,967150.0,449425.0,5
+5,426650.0,412000.0,434350.0,2124800.0,2081150.0,2232250.0,424960.0,5
+10,426750.0,416050.0,462950.0,4498900.0,4330350.0,4831850.0,449890.0,5
+20,434250.0,409000.0,480300.0,9911850.0,8956200.0,10684150.0,495592.5,5
+50,418350.0,398100.0,434700.0,22669100.0,22337400.0,23361100.0,453382.0,5
